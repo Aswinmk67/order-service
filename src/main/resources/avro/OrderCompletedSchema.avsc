@@ -1,0 +1,34 @@
+{
+  "type": "record",
+  "name": "OrderCompletedSchema",
+  "namespace": "com.micro_example.order_service.dto",
+  "fields": [
+    {
+      "name": "orderKey",
+      "type": "long"
+    },
+    {
+      "name": "orderRecipeName",
+      "type": "string"
+    },
+    {
+      "name": "producedQty",
+      "type": "long"
+    },
+    {
+      "name": "assignedArea",
+      "type": "string"
+    },
+    {
+      "name": "machineNo",
+      "type": "string"
+    },
+    {
+      "name": "barcodes",
+      "type": {
+        "type": "array",
+        "items": "string"
+      }
+    }
+  ]
+}
